@@ -33,7 +33,7 @@ Every public repository, including the early experiments and this profile. Descr
 
 <!-- REPOSITORIES:START -->
 
-**12 public repositories** · refreshed automatically from GitHub.
+**13 public repositories** · refreshed automatically from GitHub.
 
 ### AI / Machine learning
 
@@ -54,6 +54,7 @@ Every public repository, including the early experiments and this profile. Descr
 | :--- | :--- | :--- |
 | [asha-toolkit](https://github.com/Moksh-dev/asha-toolkit) | A toolkit for A\.S\.H\.A\. Volunteers for better awareness campaigns\. | TypeScript |
 | [portfolio](https://github.com/Moksh-dev/portfolio) | My own portfolio | TypeScript |
+| [resume-mokshgoel](https://github.com/Moksh-dev/resume-mokshgoel) | HTML repository; project description not provided\. | HTML |
 
 ### Profile / Tooling
 
@@ -93,11 +94,11 @@ Every public repository, including the early experiments and this profile. Descr
 
 <!-- ACTIVITY:START -->
 
-**12 public repositories** &nbsp; / &nbsp; **11 projects**
+**13 public repositories** &nbsp; / &nbsp; **12 projects**
 
-Latest project push: **2026-11-13** (UTC).
+Latest project push: **2026-12-04** (UTC).
 
-Primary language by project count: Python 4 · TypeScript 4 · C\+\+ 1 · CSS 1 · HTML 1.
+Primary language by project count: Python 4 · TypeScript 4 · HTML 2 · C\+\+ 1 · CSS 1.
 
 <sub>Source: GitHub repository metadata. One primary language per project; these counts are not a proficiency score. The profile repository is excluded from project activity.</sub>
 
