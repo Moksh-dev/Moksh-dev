@@ -33,7 +33,7 @@ Every public repository, including the early experiments and this profile. Descr
 
 <!-- REPOSITORIES:START -->
 
-**13 public repositories** · refreshed automatically from GitHub.
+**14 public repositories** · refreshed automatically from GitHub.
 
 ### AI / Machine learning
 
@@ -53,6 +53,7 @@ Every public repository, including the early experiments and this profile. Descr
 | Repository | What it does | Technologies |
 | :--- | :--- | :--- |
 | [asha-toolkit](https://github.com/Moksh-dev/asha-toolkit) | A toolkit for A\.S\.H\.A\. Volunteers for better awareness campaigns\. | TypeScript |
+| [MDP-Sensor-House](https://github.com/Moksh-dev/MDP-Sensor-House) | Public repository; project description not provided\. | Not reported by GitHub |
 | [portfolio](https://github.com/Moksh-dev/portfolio) | My own portfolio | TypeScript |
 | [resume-mokshgoel](https://github.com/Moksh-dev/resume-mokshgoel) | HTML repository; project description not provided\. | HTML |
 
@@ -94,9 +95,9 @@ Every public repository, including the early experiments and this profile. Descr
 
 <!-- ACTIVITY:START -->
 
-**13 public repositories** &nbsp; / &nbsp; **12 projects**
+**14 public repositories** &nbsp; / &nbsp; **13 projects**
 
-Latest project push: **2026-12-04** (UTC).
+Latest project push: **2026-12-09** (UTC).
 
 Primary language by project count: Python 4 · TypeScript 4 · HTML 2 · C\+\+ 1 · CSS 1.
 
